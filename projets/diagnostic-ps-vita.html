@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnostic d’un conflit logiciel sur PS Vita | Christensen Steven Mayitoukou Mouanga</title>
+<meta name="description" content="Résolution d’un incident affectant les joysticks et la connexion Bluetooth : recherche documentaire, hypothèses, tests et contournement.">
+<meta name="author" content="Christensen Steven Mayitoukou Mouanga">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Diagnostic d’un conflit logiciel sur PS Vita | Christensen Steven Mayitoukou Mouanga">
+<meta property="og:description" content="Résolution d’un incident affectant les joysticks et la connexion Bluetooth : recherche documentaire, hypothèses, tests et contournement.">
+<meta property="og:image" content="../assets/img/photo-christensen.jpg">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>
+  /* Applique le thème avant l'affichage pour éviter un flash de couleur */
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (!t) { t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html" aria-label="Accueil — Christensen Steven Mayitoukou Mouanga">
+      <span class="brand__mark" aria-hidden="true">CM</span>
+      <span class="brand__text">Christensen Mayitoukou<small>BTS SIO option SLAM</small></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <ul class="nav__list" id="nav-list">
+        <li><a class="nav__link" href="../index.html">Accueil</a></li>
+        <li><a class="nav__link" href="../parcours.html">Parcours</a></li>
+        <li><a class="nav__link" href="../competences.html">Compétences</a></li>
+        <li><a class="nav__link" href="../projets.html" aria-current="page">Projets</a></li>
+        <li><a class="nav__link" href="../tableau-synthese.html">Synthèse E5</a></li>
+        <li><a class="nav__link" href="../veille.html">Veille</a></li>
+        <li><a class="nav__link" href="../ecole.html">L’école</a></li>
+        <li><a class="nav__link" href="../contact.html">Contact</a></li>
+      </ul>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Changer de thème">
+        <span class="theme-icon-light"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span><span class="theme-icon-dark"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-controls="nav-list" aria-expanded="false" aria-label="Ouvrir le menu"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+
+<section class="page-hero project-header"><div class="container">
+  <nav class="breadcrumb" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a> / <a href="../projets.html">Projets</a> / <span aria-current="page">Diagnostic d’un conflit logiciel sur PS Vita</span></nav>
+  <span class="eyebrow">Réalisation · Professionnel</span>
+  <h1>Diagnostic d’un conflit logiciel sur PS Vita</h1>
+  <p>Résolution d’un incident affectant les joysticks et la connexion Bluetooth : recherche documentaire, hypothèses, tests et contournement.</p>
+  <div class="tags"><span class="tag tag--neutral">Diagnostic</span><span class="tag tag--neutral">Bluetooth</span><span class="tag tag--neutral">Recherche documentaire</span><span class="tag tag--neutral">Tests</span></div>
+  <dl class="facts">
+    <div class="fact"><dt>Période</dt><dd>2024</dd></div>
+    <div class="fact"><dt>Cadre de réalisation</dt><dd>Activité indépendante — intervention client</dd></div>
+    <div class="fact"><dt>Compétences E5</dt><dd>1.2, 1.5</dd></div>
+  </dl>
+</div></section>
+<section class="section"><div class="container project-layout">
+  <article class="prose">
+
+<h2>1. Contexte et problématique</h2>
+<p>Une console PS Vita présentait deux dysfonctionnements : les joysticks ne répondaient plus correctement et la connexion à des périphériques Bluetooth ne fonctionnait pas. L’origine n’était pas matérielle mais logicielle : un conflit entre des éléments installés sur la console.</p>
+
+<h2>2. Objectifs</h2>
+<ul class="list">
+  <li>Identifier la cause de l’incident.</li>
+  <li>Rétablir l’usage des joysticks et la connexion Bluetooth sans endommager la console.</li>
+</ul>
+
+<h2>3. Mon rôle</h2>
+<p>J’ai pris en charge l’incident seul : diagnostic, recherche de solution, mise en œuvre et vérification.</p>
+
+<h2>4. Méthode de diagnostic</h2>
+<ol class="steps">
+  <li><strong>Observer les symptômes</strong>Reproduire le problème et noter précisément ce qui ne fonctionne pas : joysticks, puis appairage Bluetooth.</li>
+  <li><strong>Recherche documentaire</strong>Consulter la documentation et les forums techniques, souvent en anglais, pour trouver des cas similaires.</li>
+  <li><strong>Formuler des hypothèses</strong>Lister les éléments logiciels pouvant entrer en conflit.</li>
+  <li><strong>Vérifier les hypothèses</strong>Les tester une à une pour isoler la cause réelle.</li>
+  <li><strong>Mettre en place un contournement</strong>Élaborer une manipulation qui supprime le conflit.</li>
+  <li><strong>Tester le fonctionnement</strong>Contrôler les joysticks et la connexion des périphériques Bluetooth avant de rendre la console.</li>
+</ol>
+
+<h2>5. Difficultés et solutions</h2>
+<p>Deux symptômes différents (contrôles et Bluetooth) pouvaient laisser croire à deux pannes distinctes. En les observant ensemble et en m’appuyant sur la documentation, j’ai pu les rattacher à une même cause logicielle et ne traiter qu’un seul problème.</p>
+
+<h2>6. Résultats et apprentissages</h2>
+<p>J’ai élaboré une manipulation de contournement, puis je l’ai validée par des tests de fonctionnement.</p>
+<p><strong>Ce que j’ai appris :</strong> une démarche de diagnostic structurée, la même que celle attendue en support informatique : observer, se documenter, formuler des hypothèses, tester, valider.</p>
+<p><strong>Ce que je ferais différemment :</strong> rédiger un compte rendu d’intervention (symptômes, cause, solution, tests) pour pouvoir réutiliser la solution et la transmettre.</p>
+
+
+  </article>
+  <aside class="aside" aria-label="Compétences mobilisées">
+    <div class="panel"><h3>Compétences E5 mobilisées</h3><ul class="comp-list"><li class="off"><span class="off-dot" aria-hidden="true"></span><span>1.1 Gérer le patrimoine informatique<span class="visually-hidden"> (non mobilisée)</span></span></li>
+<li><span class="check" title="Compétence mobilisée"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Oui</span></span><span><strong>1.2 Répondre aux incidents et aux demandes d’assistance et d’évolution</strong><br><span class="muted small">Diagnostic méthodique d’un incident et mise en œuvre d’une solution.</span></span></li>
+<li class="off"><span class="off-dot" aria-hidden="true"></span><span>1.3 Développer la présence en ligne de l’organisation<span class="visually-hidden"> (non mobilisée)</span></span></li>
+<li class="off"><span class="off-dot" aria-hidden="true"></span><span>1.4 Travailler en mode projet<span class="visually-hidden"> (non mobilisée)</span></span></li>
+<li><span class="check" title="Compétence mobilisée"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Oui</span></span><span><strong>1.5 Mettre à disposition des utilisateurs un service informatique</strong><br><span class="muted small">Vérification du fonctionnement avant la remise de la console à l’utilisateur.</span></span></li>
+<li class="off"><span class="off-dot" aria-hidden="true"></span><span>1.6 Organiser son développement professionnel<span class="visually-hidden"> (non mobilisée)</span></span></li></ul></div>
+  </aside>
+</div>
+<div class="container"><nav class="project-nav" aria-label="Autres réalisations"><a class="btn btn-secondary" href="services-consoles.html"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Prestations de services informatiques sur consoles</a><a class="btn btn-secondary" href="python-calcul-numerique.html">Programmation Python et calcul numérique <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav></div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year">2026</span> Christensen Steven Mayitoukou Mouanga — Étudiant en BTS SIO option SLAM, IRIS Toulouse.<br>
+    Site statique HTML, CSS et JavaScript, hébergé sur GitHub Pages.</p>
+    <ul>
+      <li><a href="../tableau-synthese.html">Tableau de synthèse</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+      <li><a href="../mentions-legales.html">Mentions légales</a></li>
+      <li><a href="https://www.linkedin.com/in/christensen-mayitoukou-mouanga" rel="noopener">LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

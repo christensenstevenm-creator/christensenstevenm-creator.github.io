@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programmation Python et calcul numérique | Christensen Steven Mayitoukou Mouanga</title>
+<meta name="description" content="Scripts Python de calcul et de traitement de données, implémentation de méthodes numériques et analyse de leur convergence.">
+<meta name="author" content="Christensen Steven Mayitoukou Mouanga">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Programmation Python et calcul numérique | Christensen Steven Mayitoukou Mouanga">
+<meta property="og:description" content="Scripts Python de calcul et de traitement de données, implémentation de méthodes numériques et analyse de leur convergence.">
+<meta property="og:image" content="../assets/img/photo-christensen.jpg">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>
+  /* Applique le thème avant l'affichage pour éviter un flash de couleur */
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (!t) { t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html" aria-label="Accueil — Christensen Steven Mayitoukou Mouanga">
+      <span class="brand__mark" aria-hidden="true">CM</span>
+      <span class="brand__text">Christensen Mayitoukou<small>BTS SIO option SLAM</small></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <ul class="nav__list" id="nav-list">
+        <li><a class="nav__link" href="../index.html">Accueil</a></li>
+        <li><a class="nav__link" href="../parcours.html">Parcours</a></li>
+        <li><a class="nav__link" href="../competences.html">Compétences</a></li>
+        <li><a class="nav__link" href="../projets.html" aria-current="page">Projets</a></li>
+        <li><a class="nav__link" href="../tableau-synthese.html">Synthèse E5</a></li>
+        <li><a class="nav__link" href="../veille.html">Veille</a></li>
+        <li><a class="nav__link" href="../ecole.html">L’école</a></li>
+        <li><a class="nav__link" href="../contact.html">Contact</a></li>
+      </ul>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Changer de thème">
+        <span class="theme-icon-light"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span><span class="theme-icon-dark"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-controls="nav-list" aria-expanded="false" aria-label="Ouvrir le menu"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+
+<section class="page-hero project-header"><div class="container">
+  <nav class="breadcrumb" aria-label="Fil d’Ariane"><a href="../index.html">Accueil</a> / <a href="../projets.html">Projets</a> / <span aria-current="page">Programmation Python et calcul numérique</span></nav>
+  <span class="eyebrow">Réalisation · Académique</span>
+  <h1>Programmation Python et calcul numérique</h1>
+  <p>Scripts Python de calcul et de traitement de données, implémentation de méthodes numériques et analyse de leur convergence.</p>
+  <div class="tags"><span class="tag tag--neutral">Python</span><span class="tag tag--neutral">JupyterLab</span><span class="tag tag--neutral">Spyder</span><span class="tag tag--neutral">Algorithmique</span><span class="tag tag--neutral">Analyse numérique</span></div>
+  <dl class="facts">
+    <div class="fact"><dt>Période</dt><dd>2025 – 2026</dd></div>
+    <div class="fact"><dt>Cadre de réalisation</dt><dd>Projets universitaires — Université de Bourgogne, Dijon</dd></div>
+    <div class="fact"><dt>Compétences E5</dt><dd>1.6</dd></div>
+  </dl>
+</div></section>
+<section class="section"><div class="container project-layout">
+  <article class="prose">
+
+<h2>1. Contexte et problématique</h2>
+<p>Dans le cadre de projets universitaires de mathématiques à l’Université de Bourgogne, j’ai programmé en Python des calculs et des méthodes numériques. L’enjeu : obtenir des résultats justes et s’assurer que les algorithmes se comportent comme prévu.</p>
+
+<h2>2. Objectifs</h2>
+<ul class="list">
+  <li>Écrire des scripts de calcul et de traitement de données numériques.</li>
+  <li>Implémenter des méthodes numériques et des modèles mathématiques.</li>
+  <li>Analyser la convergence des méthodes et vérifier la logique des algorithmes.</li>
+</ul>
+
+<h2>3. Mon rôle</h2>
+<p>Écriture, exécution et vérification des programmes.</p>
+
+<h2>4. Technologies et méthodes</h2>
+<ul class="list">
+  <li><strong>Langage</strong> : Python.</li>
+  <li><strong>Environnements</strong> : JupyterLab, pour exécuter le code par étapes et visualiser les résultats, et Spyder, pour écrire et déboguer des scripts plus longs.</li>
+  <li><strong>Structures algorithmiques</strong> : conditions, boucles et fonctions.</li>
+</ul>
+
+<h2>5. Réalisations techniques</h2>
+<p>Analyser la convergence d’une méthode numérique, c’est vérifier que les résultats successifs se rapprochent bien de la solution attendue, et à quelle vitesse. Cette exigence m’a habitué à ne pas me contenter d’un programme qui « tourne » : je contrôle que ses résultats sont cohérents avec la théorie.</p>
+
+<h2>6. Résultats et apprentissages</h2>
+<p><strong>Ce que j’ai appris :</strong> traduire un raisonnement mathématique en algorithme, organiser mon code en fonctions et vérifier mes résultats. C’est la base du travail de test en développement logiciel.</p>
+<p><strong>Ce que je ferais différemment :</strong> versionner mes scripts avec Git, les publier sur GitHub et écrire des tests automatisés (par exemple avec pytest) pour vérifier chaque fonction.</p>
+
+
+  </article>
+  <aside class="aside" aria-label="Compétences mobilisées">
+    <div class="panel"><h3>Compétences E5 mobilisées</h3><ul class="comp-list"><li class="off"><span class="off-dot" aria-hidden="true"></span><span>1.1 Gérer le patrimoine informatique<span class="visually-hidden"> (non mobilisée)</span></span></li>
+<li class="off"><span class="off-dot" aria-hidden="true"></span><span>1.2 Répondre aux incidents et aux demandes d’assistance et d’évolution<span class="visually-hidden"> (non mobilisée)</span></span></li>
+<li class="off"><span class="off-dot" aria-hidden="true"></span><span>1.3 Développer la présence en ligne de l’organisation<span class="visually-hidden"> (non mobilisée)</span></span></li>
+<li class="off"><span class="off-dot" aria-hidden="true"></span><span>1.4 Travailler en mode projet<span class="visually-hidden"> (non mobilisée)</span></span></li>
+<li class="off"><span class="off-dot" aria-hidden="true"></span><span>1.5 Mettre à disposition des utilisateurs un service informatique<span class="visually-hidden"> (non mobilisée)</span></span></li>
+<li><span class="check" title="Compétence mobilisée"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Oui</span></span><span><strong>1.6 Organiser son développement professionnel</strong><br><span class="muted small">Mise en place de mon environnement de travail (JupyterLab, Spyder) et autoformation en programmation.</span></span></li></ul></div>
+  </aside>
+</div>
+<div class="container"><nav class="project-nav" aria-label="Autres réalisations"><a class="btn btn-secondary" href="diagnostic-ps-vita.html"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Diagnostic d’un conflit logiciel sur PS Vita</a><a class="btn btn-secondary" href="rapport-latex.html">Rapport technique et supports d’exposé sous LaTeX <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav></div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year">2026</span> Christensen Steven Mayitoukou Mouanga — Étudiant en BTS SIO option SLAM, IRIS Toulouse.<br>
+    Site statique HTML, CSS et JavaScript, hébergé sur GitHub Pages.</p>
+    <ul>
+      <li><a href="../tableau-synthese.html">Tableau de synthèse</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+      <li><a href="../mentions-legales.html">Mentions légales</a></li>
+      <li><a href="https://www.linkedin.com/in/christensen-mayitoukou-mouanga" rel="noopener">LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
